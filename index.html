@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
@@ -206,5 +206,20 @@
     // 最後の問い: どの選択も考えるための入口にする
     function reflect(choice){const messages={hear:'話を聞くことは、相手を一人にしない大切な行動です。解決を急がず、気持ちを受け止めてみましょう。',consult:'相談先を一緒に探すことも支えになります。本人の気持ちや安全を大切にし、勝手に広めないことも重要です。',ignore:'どうすればよいか分からないときもあります。無視で終わらせず、まずは「大丈夫？」と声をかけることから考えてみましょう。'};document.querySelector('#reflectionFeedback').textContent=messages[choice];}
   </script>
+  <section id="survey" style="padding: 100px max(7vw, 24px); max-width: 1040px; margin: auto;">
+  <div style="font: 500 .76rem 'Noto Sans JP', sans-serif; color: #b68745; letter-spacing: .12em;">SURVEY / アンケート</div>
+  <h2 style="margin: 10px 0 18px; font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.45; font-weight: 500; color: #355c4b;">サイトのご感想をお聞かせください</h2>
+  <p style="color: #637061; max-width: 590px; font-size: 1rem; margin-bottom: 32px;">より良いサイトづくりのため、簡単なアンケートにご協力をお願いいたします。</p>
+  <div style="background: #e6ebdf; padding: clamp(16px, 3vw, 32px); border: 1px solid #c9d0c1;">
+    <iframe 
+      src="https://docs.google.com/forms/d/e/1FAIpQLSf4lY5YynX_pCfvP8nenfcaMRIlIuvt-AngKhtHQLkIIlZc9g/viewform?usp=dialog" 
+      style="width: 100%; height: 750px; border: none; background: #ffffff;" 
+      loading="lazy">
+      読み込んでいます…
+    </iframe>
+  </div>
+</section>
+
+
 </body>
 </html>
