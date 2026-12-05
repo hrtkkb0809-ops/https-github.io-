@@ -37,6 +37,76 @@
     .feature-image { width:100%; min-height:clamp(300px,48vw,520px); margin-top:65px; background:linear-gradient(#1b2b1a22,#1b2b1a22),url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1800&q=85') center/cover; }.image-caption { margin:10px 0 0; color:#71806e; font-size:.82rem; }.flow-map { display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:48px; }.flow-map div { position:relative; min-height:130px; padding:18px; background:#e6ebdf; border-right:1px solid #c9d0c1; }.flow-map div:last-child { border:0; }.flow-map b { display:block; color:#355c4b; margin-bottom:6px; }.flow-map p { margin:0; color:#637061; font-size:.86rem; line-height:1.6; }.flow-map div:not(:last-child):after { content:'→'; position:absolute; right:-10px; top:50%; z-index:1; color:#b68745; font-size:1.3rem; }.chart { margin-top:50px; padding:clamp(22px,4vw,42px); background:#e6ebdf; }.chart h3 { margin:0; color:#355c4b; font-size:1.2rem; }.chart-sub { margin:.4rem 0 24px; color:#637061; font-size:.86rem; }.bar-row { display:grid; grid-template-columns:minmax(88px,145px) 1fr 64px; gap:12px; align-items:center; margin:13px 0; font-size:.92rem; }.bar-track { height:24px; background:#f8f7f1; }.bar { height:100%; min-width:8px; background:#5f856e; }.bar.gold { background:#b68745; }.bar-value { color:#355c4b; font-weight:700; text-align:right; }.chart-reading { margin:28px 0 0; padding:18px; border-left:3px solid #b68745; background:#f8f7f1; color:#536153; font-size:.97rem; }.chart-reading b { color:#355c4b; }.chart-source { margin:14px 0 0; color:#71806e; font-size:.78rem; }.budget-key { display:grid; gap:7px; margin-top:20px; font-size:.9rem; color:#536153; }.budget-key i { display:inline-block; width:11px; height:11px; margin-right:7px; background:#b68745; }.budget-key i.want-key { background:#5f856e; }.budget-key i.save-key { background:#d5ddd0; }.record-toggle { position:fixed; z-index:31; right:20px; bottom:20px; border:1px solid #b6c1ad; background:#355c4b; color:#fff; padding:11px 15px; box-shadow:0 8px 24px #17221a25; font-size:.86rem; font-weight:700; }.record-toggle:hover { background:#263f34; }.learning-panel { position:fixed; z-index:32; top:0; right:0; width:min(365px,92vw); height:100svh; padding:28px 24px; overflow-y:auto; background:#f8f7f1; border-left:1px solid #b6c1ad; box-shadow:-12px 0 34px #17221a20; transform:translateX(105%); transition:transform .38s ease; }.learning-panel.open { transform:translateX(0); }.panel-close { position:absolute; top:14px; right:16px; width:34px; height:34px; padding:0; border:1px solid #b6c1ad; background:#f8f7f1; color:#355c4b; font-size:1.3rem; }.panel-heading { margin:0; padding-right:42px; color:#355c4b; font-size:1.35rem; }.learning-progress-header { display:flex; justify-content:space-between; margin-top:20px; color:#355c4b; font-size:.92rem; font-weight:700; }.learning-track { height:8px; margin:9px 0 8px; background:#d5ddd0; }.learning-track i { display:block; height:100%; width:0; background:#b68745; transition:width .45s ease; }.learning-panel small { color:#637061; font-size:.78rem; }.panel-rule { margin:22px 0; border:0; border-top:1px solid #c9d0c1; }.panel-subheading { margin:0 0 10px; color:#355c4b; font-size:.98rem; }.task-list { display:grid; gap:7px; color:#71806e; font-size:.87rem; }.task-list div.done { color:#355c4b; font-weight:700; }.panel-badges { display:grid; gap:8px; font-size:.87rem; color:#71806e; }.panel-badges div.earned { color:#355c4b; font-weight:700; }.next-goal { margin:0; padding:12px; border-left:3px solid #b68745; background:#e6ebdf; color:#455546; font-size:.9rem; }.badge-toast { position:fixed; z-index:40; right:20px; top:20px; width:min(290px,calc(100vw - 40px)); padding:16px; background:#355c4b; color:#fff; box-shadow:0 8px 24px #17221a30; transform:translateY(-150%); opacity:0; transition:transform .35s ease,opacity .35s ease; }.badge-toast.show { transform:translateY(0); opacity:1; }.badge-toast b { display:block; margin-top:3px; color:#ecdaa6; font-size:1.03rem; }.badge-list { display:grid; grid-template-columns:repeat(2,1fr); gap:1px; margin-top:28px; background:var(--line); }.badge { min-height:90px; padding:16px; background:#f8f7f1; color:#98a398; font-size:.88rem; }.badge b { display:block; color:inherit; }.badge.earned { color:#355c4b; background:#e6ebdf; }.badge.earned:before { content:'✓ '; color:#b68745; font-weight:800; }.certificate { display:none; position:relative; overflow:hidden; margin-top:32px; padding:clamp(25px,5vw,50px); text-align:center; border:2px solid #b68745; background:#eef1e7; }.certificate.show { display:block; animation:certificateReveal .65s ease both; }.certificate h3 { margin:8px 0; color:#355c4b; font-size:clamp(1.5rem,3vw,2.2rem); }.certificate p { color:#536153; }.certificate-stamp { position:absolute; right:clamp(16px,6vw,52px); bottom:24px; width:128px; aspect-ratio:1; display:grid; place-content:center; border:5px double #ae453c; border-radius:50%; color:#ae453c; background:#f8f7f1d9; font:700 .7rem "DM Mono"; line-height:1.35; letter-spacing:.06em; transform:rotate(12deg) scale(2.5) translateY(-260px); opacity:0; }.certificate-stamp.stamped { animation:stampDrop 1.05s cubic-bezier(.2,.9,.25,1.25) .65s both; }.why-result { display:block; margin-top:12px; padding-top:12px; border-top:1px solid #c9d0c1; color:#536153; font-size:.95rem; }.reveal { opacity:0; transform:translateY(20px); transition:opacity .7s,transform .7s; }.reveal.show { opacity:1; transform:none; } @keyframes bob { 50% { transform:translateY(8px); } } @keyframes certificateReveal { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:none; } } @keyframes stampDrop { 0% { opacity:0; transform:rotate(12deg) scale(2.5) translateY(-260px); } 70% { opacity:1; transform:rotate(12deg) scale(.92) translateY(8px); } 84% { transform:rotate(12deg) scale(1.06) translateY(-3px); } 100% { opacity:1; transform:rotate(12deg) scale(1) translateY(0); } }
     @media(max-width:760px) { .nav-links { display:none; }.grid { grid-template-columns:1fr 1fr; }.split,.money-grid,.comparison,.flow-map { grid-template-columns:1fr; }.flow-map div { min-height:0; border-right:0; border-bottom:1px solid #c9d0c1; }.flow-map div:not(:last-child):after { content:'↓'; top:auto; bottom:-14px; right:50%; }.choices { grid-template-columns:1fr; }.balance { max-width:300px; margin:auto; }.actions { grid-template-columns:1fr; } section { padding-top:75px; } }
   </style>
+  <style>
+    .reveal h2 {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .65s ease, transform .65s ease;
+      transition-delay: .08s;
+    }
+    .reveal.show h2 { opacity: 1; transform: none; }
+    #world .grid .card { transition: opacity .65s ease, transform .65s ease; }
+    #world .grid.motion-pending .card { opacity: 0; transform: translateY(12px); }
+    #world .grid.is-visible .card { opacity: 1; transform: none; }
+    #world .grid.is-visible .card:nth-child(2) { transition-delay: .1s; }
+    #world .grid.is-visible .card:nth-child(3) { transition-delay: .2s; }
+    #world .grid.is-visible .card:nth-child(4) { transition-delay: .3s; }
+    .photo { transition: transform .65s ease; transform-origin: center; }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      .photo:hover { transform: scale(1.05); }
+    }
+    .flow-map.motion-pending div {
+      opacity: 0;
+      transform: translateX(-14px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .flow-map.is-visible div { opacity: 1; transform: none; }
+    .flow-map.is-visible div:nth-child(2) { transition-delay: .1s; }
+    .flow-map.is-visible div:nth-child(3) { transition-delay: .2s; }
+    .flow-map.is-visible div:nth-child(4) { transition-delay: .3s; }
+    .flow-map.is-visible div:nth-child(5) { transition-delay: .4s; }
+    .flow-map.motion-pending div:not(:last-child)::after {
+      opacity: 0;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: opacity .2s ease, transform .55s ease;
+    }
+    .flow-map.is-visible div:nth-child(1)::after { opacity: 1; transform: scaleX(1); transition-delay: .25s; }
+    .flow-map.is-visible div:nth-child(2)::after { opacity: 1; transform: scaleX(1); transition-delay: .35s; }
+    .flow-map.is-visible div:nth-child(3)::after { opacity: 1; transform: scaleX(1); transition-delay: .45s; }
+    .flow-map.is-visible div:nth-child(4)::after { opacity: 1; transform: scaleX(1); transition-delay: .55s; }
+    .chart .bar { transition: width .7s ease; }
+    .chart.is-visible .bar { width: var(--bar-target-width); }
+    .chart.motion-pending .bar { width: 0 !important; min-width: 0; }
+    .chart .bar-value { font-variant-numeric: tabular-nums; }
+    @media (max-width: 760px) {
+      .flow-map.motion-pending div:not(:last-child)::after {
+        transform: scaleY(0);
+        transform-origin: center top;
+      }
+      .flow-map.is-visible div:not(:last-child)::after { transform: scaleY(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal, .reveal h2, #world .grid .card, .flow-map div, .chart .bar, .photo {
+        animation: none !important;
+        transition: none !important;
+      }
+      .reveal, .reveal h2, #world .grid .card, .flow-map div {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .flow-map div:not(:last-child)::after {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .chart.motion-pending .bar {
+        width: var(--bar-target-width) !important;
+        min-width: 8px;
+      }
+      .photo:hover { transform: none !important; }
+    }
+  </style>
 </head>
 <body>
   <nav class="nav"><span class="brand">世界の格差を考える｜探究ノート</span><div class="nav-links"><a href="#world">世界</a><a href="#story">体験</a><a href="#money">お金</a><a href="#protect">守る</a><a href="#action">行動</a></div></nav>
@@ -49,7 +119,7 @@
     <section id="diagnosis" class="reveal"><span class="section-tag">はじめに、自分の毎日から</span><h2>あなたはどれだけ<br>恵まれている？</h2><p class="intro">あたりまえに見える毎日も、すべての人に同じようにあるわけではありません。自分の環境を静かに見つめてみましょう。</p><div class="diagnostic"><div class="diagnostic-head"><h3>環境チェック</h3><span id="diagnosisCount" class="diagnostic-count">1 / 5</span></div><div id="diagnosisQuestion" class="diagnostic-question"></div><div id="diagnosisChoices" class="binary"></div><div id="diagnosisResult" class="diagnostic-result"></div><button id="diagnosisReset" class="primary" style="display:none;margin-top:18px">もう一度チェックする</button></div></section>
     <section class="reveal"><span class="section-tag">今日の気づき</span><div class="tip"><h3>今日の豆知識</h3><p id="dailyTip"></p><small id="dailyTipSource"></small></div><div class="field-note"><b>私がこのテーマを選んだ理由</b>ニュースで見た遠い国の話を調べ始めたら、日本の学校生活や、毎月のお金の使い方にもつながっていると気づきました。このサイトでは、調べたことと、考えたことを自分の言葉でまとめています。</div><div class="feature-image" role="img" aria-label="地域で協力する人々の写真"></div><p class="image-caption">この写真から考えたこと：格差の課題は、一人で解決するものではなく、地域で支え合う仕組みとも関係する。画像：<a target="_blank" rel="noopener" href="https://unsplash.com/photos/people-standing-on-grass-field-1469571486292">Unsplash / free photo</a></p></section>
     <section id="world" class="reveal"><span class="section-tag">01｜世界で起きていること</span><h2>毎日の「あたりまえ」が<br>あたりまえではない場所</h2><p class="intro">住んでいる場所や家庭の状況によって、学校、水、食事に近づくことが難しい場合があります。</p>
-      <div class="grid"><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1504150558240-0b4fd8946624?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">学ぶ場の写真：教室があっても、距離・費用・家の仕事が通学の壁になることを考える。</p><div class="card-body"><span class="icon">01</span><h3>学校へ行けない</h3><p>家計、距離、家事や仕事の手伝いなどが学びを続ける壁になることがあります。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">水を運ぶ場面を想像する写真：水の確保に使う時間が、学校や休息にも影響します。</p><div class="card-body"><span class="icon">02</span><h3>安全な水が遠い</h3><p>水を手に入れるために、毎日長い距離を歩く子どももいます。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">食事を分け合う写真：栄養は、健康だけでなく集中して学ぶ力にも関わります。</p><div class="card-body"><span class="icon">03</span><h3>栄養が足りない</h3><p>十分な食事は、健康だけでなく集中して学ぶ力にもつながります。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">地域の暮らしを写す写真：住む地域の環境は、仕事・水・学校への近さに関係します。</p><div class="card-body"><span class="icon">04</span><h3>貧困の連鎖</h3><p>学ぶ機会が少ないと、将来の選択肢もせばまりやすくなります。</p></div></article></div><p class="image-caption">画像出典：すべて <a target="_blank" rel="noopener" href="https://unsplash.com/">Unsplash</a> のフリー素材。写真は特定の国・個人の状況を示す証拠ではなく、本文で扱う課題を考えるためのイメージとして使用しています。</p>
+      <div class="grid"><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1761208662734-fb46f1398551?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">学ぶ場の写真：教室があっても、距離・費用・家の仕事が通学の壁になることを考える。</p><div class="card-body"><span class="icon">01</span><h3>学校へ行けない</h3><p>家計、距離、家事や仕事の手伝いなどが学びを続ける壁になることがあります。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1760873059715-7c7cfbe2a2c6?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">水を運ぶ場面を想像する写真：水の確保に使う時間が、学校や休息にも影響します。</p><div class="card-body"><span class="icon">02</span><h3>安全な水が遠い</h3><p>水を手に入れるために、毎日長い距離を歩く子どももいます。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1588075506694-d6ab61c85d2c?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">食事を分け合う写真：栄養は、健康だけでなく集中して学ぶ力にも関わります。</p><div class="card-body"><span class="icon">03</span><h3>栄養が足りない</h3><p>十分な食事は、健康だけでなく集中して学ぶ力にもつながります。</p></div></article><article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1761342612052-daf3659c637f?auto=format&fit=crop&w=800&q=75')"></div><p class="photo-note">地域の暮らしを写す写真：住む地域の環境は、仕事・水・学校への近さに関係します。</p><div class="card-body"><span class="icon">04</span><h3>貧困の連鎖</h3><p>学ぶ機会が少ないと、将来の選択肢もせばまりやすくなります。</p></div></article></div><p class="image-caption">画像出典：すべて <a target="_blank" rel="noopener" href="https://unsplash.com/">Unsplash</a> のフリー素材。写真は特定の国・個人の状況を示す証拠ではなく、本文で扱う課題を考えるためのイメージとして使用しています。</p>
       <div class="chart"><h3>世界｜学校に通っていない子ども・若者</h3><p class="chart-sub">教育段階別の推計（2023年、世界）</p><div class="bar-row"><span>初等教育年齢</span><div class="bar-track"><div class="bar gold" style="width:25.5%"></div></div><strong class="bar-value">6,400万人</strong></div><div class="bar-row"><span>前期中等教育年齢</span><div class="bar-track"><div class="bar gold" style="width:24.3%"></div></div><strong class="bar-value">6,100万人</strong></div><div class="bar-row"><span>後期中等教育年齢</span><div class="bar-track"><div class="bar" style="width:50.2%"></div></div><strong class="bar-value">1億2,600万人</strong></div><p class="chart-reading"><b>このグラフから分かること</b><br>学校に通っていない子ども・若者は、世界で合計約2億5,100万人と推計されています。特に後期中等教育年齢で人数が多く、進学や就労への移行期に、学費、距離、家計、紛争などの壁が重なりやすいことを考えさせられます。</p><p class="chart-source">出典：<a target="_blank" rel="noopener" href="https://www.unesco.org/gem-report/en/2024-gender-report">UNESCO Global Education Monitoring Report（2024年、2023年推計）</a>。地域や国による差があるため、世界全体の数だけで各地域を判断しないことが大切です。</p></div><div class="sources">出典: <a target="_blank" rel="noopener" href="https://www.unicef.org/japan/what-we-do/education">UNICEF 教育</a><a target="_blank" rel="noopener" href="https://data.worldbank.org/topic/poverty">World Bank Poverty</a><a target="_blank" rel="noopener" href="https://www.un.org/sustainabledevelopment/">United Nations SDGs</a></div>
     </section>
 
@@ -81,10 +151,156 @@
   </main>
   <footer class="footer">世界の格差と未来を考える ｜ 探究学習作品　統計・支援情報は掲載機関の最新ページをご確認ください。</footer>
   <script>
-    // 画面に入った要素をやわらかく表示するスクロール演出
-    new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('show'); }), { threshold:.12 }).observe ? document.querySelectorAll('.reveal').forEach(item => new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('show'); }), {threshold:.12}).observe(item)) : null;
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const supportsIntersectionObserver = 'IntersectionObserver' in window;
+      const motionTargets = document.querySelectorAll('#world .grid, .flow-map, .chart');
 
+      document.querySelectorAll('#world .card').forEach(card => {
+        const photo = card.querySelector('.photo');
+        const heading = card.querySelector('h3');
+        const note = card.querySelector('.photo-note');
+        if (photo && heading && note) {
+          photo.setAttribute('role', 'img');
+          photo.setAttribute('aria-label', `${heading.textContent.trim()}：${note.textContent.trim()}`);
+        }
+      });
+
+      function prepareChart(chart) {
+        chart.querySelectorAll('.bar').forEach(bar => {
+          bar.style.setProperty('--bar-target-width', bar.style.width);
+          bar.style.removeProperty('width');
+        });
+        chart.querySelectorAll('.bar-value').forEach(value => {
+          const text = value.textContent.trim();
+          const percent = text.match(/^([\d,]+(?:\.\d+)?)%$/);
+          const people = text.match(/(?:(\d+)億)?([\d,]+)万人$/);
+          if (percent) {
+            value.dataset.countTarget = String(Math.round(Number(percent[1].replace(/,/g, '')) * 10));
+            value.dataset.countFormat = 'percent';
+            value.dataset.countFinal = text;
+            value.textContent = '0.0%';
+          } else if (people) {
+            value.dataset.countTarget = String(Number(people[1] || 0) * 10000 + Number(people[2].replace(/,/g, '')));
+            value.dataset.countFormat = 'people';
+            value.dataset.countFinal = text;
+            value.textContent = '0万人';
+          }
+        });
+      }
+
+      function formatCount(value, format) {
+        if (format === 'percent') return `${(value / 10).toFixed(1)}%`;
+        const oku = Math.floor(value / 10000);
+        const remainder = value % 10000;
+        return oku
+          ? `${oku}億${remainder.toLocaleString('ja-JP')}万人`
+          : `${value.toLocaleString('ja-JP')}万人`;
+      }
+
+      function animateCounter(value) {
+        const target = Number(value.dataset.countTarget);
+        const format = value.dataset.countFormat;
+        const start = performance.now();
+        const duration = 700;
+        function tick(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          value.textContent = formatCount(Math.round(target * eased), format);
+          if (progress < 1) requestAnimationFrame(tick);
+          else value.textContent = value.dataset.countFinal;
+        }
+        requestAnimationFrame(tick);
+      }
+
+      motionTargets.forEach(target => {
+        target.classList.add('motion-pending');
+        if (target.classList.contains('chart')) prepareChart(target);
+      });
+
+      const revealTargets = document.querySelectorAll('.reveal');
+      let revealObserver;
+      if (reduceMotion || !supportsIntersectionObserver) {
+        revealTargets.forEach(section => section.classList.add('show'));
+      } else {
+        revealObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('show');
+            revealObserver.unobserve(entry.target);
+          });
+        }, { threshold: .05, rootMargin: '0px 0px 60px 0px' });
+        revealTargets.forEach(section => revealObserver.observe(section));
+      }
+
+      if (reduceMotion || !supportsIntersectionObserver) {
+        motionTargets.forEach(target => {
+          target.classList.remove('motion-pending');
+          target.classList.add('is-visible');
+          if (target.classList.contains('chart')) {
+            target.querySelectorAll('.bar-value[data-count-final]').forEach(value => {
+              value.textContent = value.dataset.countFinal;
+            });
+          }
+        });
+        return;
+      }
+
+      function revealMotionTarget(target) {
+        if (target.classList.contains('is-visible')) return;
+        target.classList.add('is-visible');
+        target.classList.remove('motion-pending');
+        if (target.classList.contains('chart')) {
+          target.querySelectorAll('.bar-value[data-count-target]').forEach(animateCounter);
+        }
+      }
+
+      const motionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          revealMotionTarget(entry.target);
+          motionObserver.unobserve(entry.target);
+        });
+      }, { threshold: .18 });
+      motionTargets.forEach(target => motionObserver.observe(target));
+
+      function checkVisibleTargets() {
+        const viewportHeight = document.documentElement.clientHeight;
+        revealTargets.forEach(section => {
+          if (section.classList.contains('show')) return;
+          const rect = section.getBoundingClientRect();
+          if (rect.top < viewportHeight + 60 && rect.bottom > -60) {
+            section.classList.add('show');
+            revealObserver.unobserve(section);
+          }
+        });
+        motionTargets.forEach(target => {
+          if (target.classList.contains('is-visible')) return;
+          const rect = target.getBoundingClientRect();
+          if (rect.top < viewportHeight + 60 && rect.bottom > -60) {
+            revealMotionTarget(target);
+            motionObserver.unobserve(target);
+          }
+        });
+      }
+
+      let visibilityCheckScheduled = false;
+      function scheduleVisibilityCheck() {
+        if (visibilityCheckScheduled) return;
+        visibilityCheckScheduled = true;
+        requestAnimationFrame(() => {
+          visibilityCheckScheduled = false;
+          checkVisibleTargets();
+        });
+      }
+      window.addEventListener('scroll', scheduleVisibilityCheck, { passive: true });
+      window.addEventListener('resize', scheduleVisibilityCheck, { passive: true });
+      checkVisibleTargets();
+    })();
+  </script>
+  <script>
     // 学習の進捗とバッジ
+
     const learningTasks=['diagnosis','world','japan','story','life','budget','safety','quiz','challenge'];
     const completedLearning=new Set(), earnedBadges=new Set();
     const badgeData={diagnosis:'気づきの第一歩',story:'世界を知る人',budget:'お金管理ビギナー',safetyMaster:'防犯マスター',quiz:'格差博士',all:'未来を考える探究者'};
@@ -206,8 +422,7 @@
     // 最後の問い: どの選択も考えるための入口にする
     function reflect(choice){const messages={hear:'話を聞くことは、相手を一人にしない大切な行動です。解決を急がず、気持ちを受け止めてみましょう。',consult:'相談先を一緒に探すことも支えになります。本人の気持ちや安全を大切にし、勝手に広めないことも重要です。',ignore:'どうすればよいか分からないときもあります。無視で終わらせず、まずは「大丈夫？」と声をかけることから考えてみましょう。'};document.querySelector('#reflectionFeedback').textContent=messages[choice];}
   </script>
-  
-<div style="text-align: center; margin: 40px 0 80px; padding: 0 24px;">
+  <div style="text-align: center; margin: 40px 0 80px; padding: 0 24px;">
     <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 16px;">サイトを見た感想やご意見があれば、ぜひお聞かせください。</p>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSf4lY5YynX_pCfvP8nenfcaMRIlIuvt-AngKhtHQLkIIlZc9g/viewform?usp=header" 
        target="_blank" 
